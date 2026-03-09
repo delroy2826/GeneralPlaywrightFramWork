@@ -1,0 +1,14 @@
+[
+  {
+    "testName": "Valid login",
+    "email": "testglinish@example.com",
+    "password": "testglinishpw",
+    "expected": "success"
+  },
+  {
+    "testName": "Invalid login",
+    "email": "abcxyz@xyz.com",
+    "password": "abcxyx",
+    "expected": "failure"
+  }
+]

@@ -1,0 +1,3 @@
+testName,email,password,expected
+Valid login,testglinish@example.com,testglinishpw,success
+Invalid login,abcxyz@xyz.com,abcxyx,failure
